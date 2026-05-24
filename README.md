@@ -194,6 +194,9 @@ A carefully curated collection of outstanding libraries, tools, services, protoc
   - [toncenter/pytonlib](https://github.com/toncenter/pytonlib) - Python wrapper for Tonlib.
   - [yungwine/TonTools](https://github.com/yungwine/TonTools) - High-level library for HTTP/ADNL.
 
+- PHP
+  - [amashukov/ton-php](https://github.com/AndreyMashukov/ton-php) - Zero-dependency pure-PHP TON SDK: TLB/BOC, Ed25519 + mnemonic, Wallet v4r2, typed toncenter client.
+
 - Other Languages
   - Go
     - [xssnick/tonutils-go](https://github.com/xssnick/tonutils-go) - Comprehensive Go SDK.
